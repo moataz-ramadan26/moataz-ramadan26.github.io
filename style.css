@@ -59,7 +59,7 @@ h1 {
 
 #github{
     background-color: #b8b5b5;
-    color: #555;
+    color: #181717;
     text-decoration: none;
     margin-left: 15px;
     margin-bottom: 5px;
@@ -73,8 +73,8 @@ h1 {
 }
 
 #gmail{
-    background-color: rgb(219, 172, 172);
-    color: red;
+    background-color: rgb(236, 202, 202);
+    color:#EA4335 ;
     padding: 5px;
     margin-left: 40px;
     margin-bottom: 5px;
@@ -88,8 +88,8 @@ h1 {
 }
 
 #linkedin{
-    background-color: rgb(151, 151, 231);
-    color: blue;
+    background-color: rgb(185, 185, 231);
+    color: #0A66C2;
     padding: 5px;
     margin-left: 15px;
     margin-bottom: 5px;
