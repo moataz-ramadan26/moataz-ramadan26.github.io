@@ -55,9 +55,10 @@ h1 {
     justify-content: center;
     min-width: 140px;
     gap: 8px;
+
 }
 
-#github{
+#github {
     background-color: #b8b5b5;
     color: #181717;
     text-decoration: none;
@@ -72,9 +73,9 @@ h1 {
     gap: 8px;
 }
 
-#gmail{
+#gmail {
     background-color: rgb(236, 202, 202);
-    color:#EA4335 ;
+    color: #EA4335;
     padding: 5px;
     margin-left: 40px;
     margin-bottom: 5px;
@@ -87,7 +88,7 @@ h1 {
     min-width: 140px;
 }
 
-#linkedin{
+#linkedin {
     background-color: rgb(185, 185, 231);
     color: #0A66C2;
     padding: 5px;
@@ -123,7 +124,23 @@ nav a {
     color: #1e293b;
     text-decoration: none;
     font-weight: 500;
-    border-bottom: 1px solid #eee;
+    /* border-bottom: 1px solid rgb(128, 197, 197); */
+}
+
+.btn {
+    background: transparent;
+    color: cadetblue;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+}
+
+.btn span {
+    color: cadetblue;
+    font-size: 20px;
+    font-weight: 500;
 }
 
 #hero {
@@ -137,6 +154,7 @@ nav a {
 .img img {
     width: 500px;
     align-items: center;
+    border-radius: 20px;
 }
 
 footer {
@@ -151,4 +169,3 @@ footer {
     color: cadetblue;
     font-weight: 600;
 }
-
