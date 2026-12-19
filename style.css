@@ -129,7 +129,7 @@ nav a {
 
 .btn {
     background: transparent;
-    color: cadetblue;
+    color: rgb(128, 197, 197);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -138,7 +138,7 @@ nav a {
 }
 
 .btn span {
-    color: cadetblue;
+    color: rgb(128, 197, 197);
     font-size: 20px;
     font-weight: 500;
 }
